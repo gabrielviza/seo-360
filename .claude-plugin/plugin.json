@@ -1,0 +1,12 @@
+{
+  "name": "seo-360",
+  "version": "2.0.0",
+  "description": "Diagnóstico SEO 360 con Claude Code: escanea SEO técnico, velocidad, Search Console, Google Business, SEO local y visibilidad en ChatGPT, y entrega informe técnico (Excel) y reporte ejecutivo estilo agencia (PDF). Metodología de Ecosistema Digital 360.",
+  "author": {
+    "name": "Gabriel Viza · @gabriel.viza",
+    "url": "https://www.skool.com/ecosistema-digital-360/about"
+  },
+  "homepage": "https://github.com/gabrielviza/seo-360",
+  "repository": "https://github.com/gabrielviza/seo-360",
+  "keywords": ["seo", "auditoria-seo", "geo", "chatgpt", "seo-local", "google-business-profile", "search-console", "reporte-ejecutivo", "espanol"]
+}

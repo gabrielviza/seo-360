@@ -1,0 +1,17 @@
+{
+  "name": "seo-360",
+  "owner": {
+    "name": "Gabriel Viza · Ecosistema Digital 360"
+  },
+  "metadata": {
+    "description": "Habilidades de SEO de la comunidad Ecosistema Digital 360."
+  },
+  "plugins": [
+    {
+      "name": "seo-360",
+      "source": "./",
+      "description": "Diagnóstico SEO 360: informe técnico + reporte ejecutivo. Google, Maps y ChatGPT.",
+      "version": "2.0.0"
+    }
+  ]
+}

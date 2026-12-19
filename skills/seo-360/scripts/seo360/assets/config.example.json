@@ -1,0 +1,17 @@
+{
+  "domain": "terruacafe.com",
+  "business_name": "Terruá Café",
+  "location": "Peru",
+  "language": "es",
+  "brand_terms": ["terrua", "terruá"],
+  "direct_competitors": ["cafedelima.pe", "cafelab.pe", "artecafeperu.com"],
+  "seed_keywords": ["café de especialidad", "café peruano", "café en grano", "café orgánico", "café de altura", "cafetería miraflores"],
+  "seasonality_keywords": ["café en grano", "cafetería miraflores", "café de especialidad"],
+  "local_query": "cafetería de especialidad miraflores",
+  "youtube_query": "café de especialidad perú",
+  "ai_prompts": [
+    "¿Cuáles son las mejores cafeterías de especialidad en Miraflores, Lima?",
+    "¿Dónde puedo comprar café peruano en grano de especialidad?"
+  ],
+  "llm_model": "gpt-4o"
+}

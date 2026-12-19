@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Flujo: prompt inicial, escaneo, base de datos y dos reportes">
+  <defs>
+    <style>.t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}</style>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8622a"/></marker>
+  </defs>
+  <rect width="1280" height="420" rx="24" fill="#0d0d0e"/>
+  <g class="t">
+    <!-- 1 -->
+    <rect x="40" y="120" width="230" height="180" rx="18" fill="#151517" stroke="#2a2a2e"/>
+    <circle cx="74" cy="154" r="18" fill="#e8622a"/><text x="74" y="160" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">1</text>
+    <text x="102" y="160" font-size="19" font-weight="700" fill="#f2f2f3">Prompt inicial</text>
+    <text x="62" y="200" font-size="15" fill="#9a9aa3">Tu sitio, ciudad, qué vendes</text>
+    <text x="62" y="224" font-size="15" fill="#9a9aa3">Perfil de Google Maps</text>
+    <text x="62" y="248" font-size="15" fill="#9a9aa3">3 respuestas de ChatGPT</text>
+    <text x="62" y="272" font-size="15" fill="#9a9aa3">Search Console <tspan fill="#e8622a">(opcional)</tspan></text>
+    <!-- 2 -->
+    <rect x="320" y="60" width="290" height="300" rx="18" fill="#151517" stroke="#e8622a"/>
+    <circle cx="354" cy="94" r="18" fill="#e8622a"/><text x="354" y="100" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">2</text>
+    <text x="382" y="100" font-size="19" font-weight="700" fill="#f2f2f3">Escaneo 360</text>
+    <g font-size="15" fill="#cfcfd4">
+      <text x="344" y="140">● robots, sitemap, indexación</text>
+      <text x="344" y="166">● Schema, H1, metas, imágenes</text>
+      <text x="344" y="192">● Core Web Vitals (PageSpeed)</text>
+      <text x="344" y="218">● Search Console: clics reales</text>
+      <text x="344" y="244">● Google Business y SEO local</text>
+      <text x="344" y="270">● ChatGPT: ¿te recomienda?</text>
+      <text x="344" y="296">● Con DataForSEO: keywords,</text>
+      <text x="358" y="320">competencia, backlinks, mapa</text>
+    </g>
+    <!-- 3 -->
+    <rect x="660" y="140" width="200" height="140" rx="18" fill="#151517" stroke="#2a2a2e"/>
+    <circle cx="694" cy="174" r="18" fill="#e8622a"/><text x="694" y="180" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">3</text>
+    <text x="722" y="180" font-size="19" font-weight="700" fill="#f2f2f3">Diagnóstico</text>
+    <text x="682" y="216" font-size="15" fill="#9a9aa3">8 bloques del M2</text>
+    <text x="682" y="240" font-size="15" fill="#9a9aa3">Puntaje 0-100</text>
+    <text x="682" y="264" font-size="15" fill="#9a9aa3">Historial en SQLite</text>
+    <!-- 4 -->
+    <rect x="910" y="50" width="330" height="150" rx="18" fill="#151517" stroke="#2a2a2e"/>
+    <circle cx="944" cy="84" r="18" fill="#e8622a"/><text x="944" y="90" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">4</text>
+    <text x="972" y="90" font-size="19" font-weight="700" fill="#f2f2f3">Informe técnico</text>
+    <text x="932" y="128" font-size="15" fill="#9a9aa3">Excel: resumen gerencial, plan de</text>
+    <text x="932" y="152" font-size="15" fill="#9a9aa3">tareas por responsable y plataforma</text>
+    <text x="932" y="176" font-size="15" fill="#9a9aa3">+ dashboard web (con DataForSEO)</text>
+    <rect x="910" y="220" width="330" height="150" rx="18" fill="#e8622a"/>
+    <circle cx="944" cy="254" r="18" fill="#0d0d0e"/><text x="944" y="260" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">5</text>
+    <text x="972" y="260" font-size="19" font-weight="800" fill="#fff">Reporte ejecutivo</text>
+    <text x="932" y="298" font-size="15" fill="#fff">Estilo agencia, listo en PDF: resumen,</text>
+    <text x="932" y="322" font-size="15" fill="#fff">prioridades, matriz impacto × esfuerzo</text>
+    <text x="932" y="346" font-size="15" fill="#fff">y hoja de ruta 30 · 60 · 90 días</text>
+  </g>
+  <g stroke="#e8622a" stroke-width="3" fill="none" marker-end="url(#a)">
+    <path d="M272 210H316"/>
+    <path d="M612 210H656"/>
+    <path d="M862 195C885 195 885 125 906 125"/>
+    <path d="M862 225C885 225 885 295 906 295"/>
+  </g>
+</svg>

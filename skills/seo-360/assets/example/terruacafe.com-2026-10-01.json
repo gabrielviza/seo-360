@@ -1,0 +1,2882 @@
+{
+ "domain": "terruacafe.com",
+ "business_name": "Terruá Café",
+ "location": "Peru",
+ "language": "es",
+ "run_date": "2026-10-01",
+ "source": "dataforseo-mcp",
+ "overview": {
+  "keywords": 48,
+  "etv": 706.4,
+  "paid_cost": 74.8,
+  "is_new": 28,
+  "is_up": 6,
+  "is_down": 11,
+  "is_lost": 15,
+  "pos_dist": {
+   "1": 1,
+   "2-3": 5,
+   "4-10": 6,
+   "11-20": 13,
+   "21-30": 5,
+   "31-40": 13,
+   "41-50": 4,
+   "51-60": 1
+  }
+ },
+ "history": [
+  {
+   "month": "2026-04",
+   "keywords": 36,
+   "etv": 1111.5
+  },
+  {
+   "month": "2026-05",
+   "keywords": 40,
+   "etv": 1026.9
+  },
+  {
+   "month": "2026-06",
+   "keywords": 35,
+   "etv": 2126.2
+  },
+  {
+   "month": "2026-07",
+   "keywords": 36,
+   "etv": 1813.6
+  },
+  {
+   "month": "2026-08",
+   "keywords": 38,
+   "etv": 1431.2
+  },
+  {
+   "month": "2026-09",
+   "keywords": 46,
+   "etv": 737.0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://terruacafe.com/",
+   "etv": 624.3,
+   "keywords": 37
+  },
+  {
+   "url": "https://terruacafe.com/producto/shampoo-natural-de-cafe-y-sabila/",
+   "etv": 51.2,
+   "keywords": 3
+  },
+  {
+   "url": "https://terruacafe.com/producto/jabon-exfoliante-de-cafe/",
+   "etv": 13.3,
+   "keywords": 1
+  },
+  {
+   "url": "https://terruacafe.com/cafeteria-miraflores/",
+   "etv": 10.7,
+   "keywords": 5
+  },
+  {
+   "url": "https://terruacafe.com/producto/cold-brew/",
+   "etv": 6.9,
+   "keywords": 2
+  }
+ ],
+ "subdomains": [
+  {
+   "subdomain": "terruacafe.com",
+   "keywords": 48,
+   "etv": 706.4
+  }
+ ],
+ "keywords": [
+  {
+   "keyword": "cafe",
+   "volume": 49500,
+   "cpc": 0.11,
+   "competition": "LOW",
+   "kd": 9,
+   "intent": "informational",
+   "position": 22,
+   "url": "https://terruacafe.com/",
+   "etv": 65.996
+  },
+  {
+   "keyword": "cafeteria",
+   "volume": 40500,
+   "cpc": 0.1,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "informational",
+   "position": 5,
+   "url": "https://terruacafe.com/",
+   "etv": 331.32
+  },
+  {
+   "keyword": "caleta dolsa coffee",
+   "volume": 9900,
+   "cpc": 0.1,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "transactional",
+   "position": 50,
+   "url": "https://terruacafe.com/",
+   "etv": 5.155
+  },
+  {
+   "keyword": "cold brew",
+   "volume": 5400,
+   "cpc": 0.2,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "informational",
+   "position": 37,
+   "url": "https://terruacafe.com/producto/cold-brew/",
+   "etv": 6.787
+  },
+  {
+   "keyword": "cafeterias miraflores",
+   "volume": 4400,
+   "cpc": 0.08,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 7,
+   "url": "https://terruacafe.com/",
+   "etv": 16.213
+  },
+  {
+   "keyword": "cafetería miraflores",
+   "volume": 4400,
+   "cpc": 0.08,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 5,
+   "url": "https://terruacafe.com/",
+   "etv": 10.83
+  },
+  {
+   "keyword": "cafe floral",
+   "volume": 3600,
+   "cpc": 0.02,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 35,
+   "url": "https://terruacafe.com/",
+   "etv": 3.547
+  },
+  {
+   "keyword": "la teoria de los 6 cafes",
+   "volume": 3600,
+   "cpc": 0.21,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "informational",
+   "position": 35,
+   "url": "https://terruacafe.com/",
+   "etv": 5.396
+  },
+  {
+   "keyword": "la teoría de los 6 cafés",
+   "volume": 3600,
+   "cpc": 0.21,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "informational",
+   "position": 35,
+   "url": "https://terruacafe.com/",
+   "etv": 4.668
+  },
+  {
+   "keyword": "cafeteria latte",
+   "volume": 2400,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "transactional",
+   "position": 31,
+   "url": "https://terruacafe.com/cafeteria-miraflores/",
+   "etv": 3.371
+  },
+  {
+   "keyword": "neira café lab miraflores",
+   "volume": 2400,
+   "cpc": 0.08,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 51,
+   "url": "https://terruacafe.com/",
+   "etv": 1.004
+  },
+  {
+   "keyword": "cafe miraflores",
+   "volume": 1900,
+   "cpc": 0.07,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 4,
+   "url": "https://terruacafe.com/",
+   "etv": 33.86
+  },
+  {
+   "keyword": "cafeteria miraflores",
+   "volume": 1900,
+   "cpc": 0.07,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 7,
+   "url": "https://terruacafe.com/",
+   "etv": 9.249
+  },
+  {
+   "keyword": "cafés miraflores",
+   "volume": 1900,
+   "cpc": 0.07,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 5,
+   "url": "https://terruacafe.com/",
+   "etv": 0.183
+  },
+  {
+   "keyword": "lautrec cafe",
+   "volume": 1900,
+   "cpc": 0.07,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 19,
+   "url": "https://terruacafe.com/",
+   "etv": 10.285
+  },
+  {
+   "keyword": "lautrec café",
+   "volume": 1900,
+   "cpc": 0.07,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 17,
+   "url": "https://terruacafe.com/",
+   "etv": 3.712
+  },
+  {
+   "keyword": "cafe en miraflores",
+   "volume": 1600,
+   "cpc": 0.1,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 5,
+   "url": "https://terruacafe.com/",
+   "etv": 30.397
+  },
+  {
+   "keyword": "cafes en miraflores",
+   "volume": 1600,
+   "cpc": 0.1,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "commercial",
+   "position": 5,
+   "url": "https://terruacafe.com/",
+   "etv": 0.393
+  },
+  {
+   "keyword": "cafeteria en miraflores",
+   "volume": 1600,
+   "cpc": 0.1,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 5,
+   "url": "https://terruacafe.com/",
+   "etv": 0.427
+  },
+  {
+   "keyword": "cafetería en miraflores",
+   "volume": 1600,
+   "cpc": 0.1,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 5,
+   "url": "https://terruacafe.com/",
+   "etv": 0.427
+  },
+  {
+   "keyword": "café en miraflores",
+   "volume": 1600,
+   "cpc": 0.1,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 5,
+   "url": "https://terruacafe.com/",
+   "etv": 0.427
+  },
+  {
+   "keyword": "café sur",
+   "volume": 1600,
+   "cpc": 0.09,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 43,
+   "url": "https://terruacafe.com/",
+   "etv": 0.02
+  },
+  {
+   "keyword": "grano dorado evolèt café boutique",
+   "volume": 1600,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "informational",
+   "position": 14,
+   "url": "https://terruacafe.com/",
+   "etv": 8.717
+  },
+  {
+   "keyword": "artesanal cafe",
+   "volume": 1300,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 20,
+   "url": "https://terruacafe.com/",
+   "etv": 6.264
+  },
+  {
+   "keyword": "artesano cafe",
+   "volume": 1300,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 34,
+   "url": "https://terruacafe.com/",
+   "etv": 0.987
+  },
+  {
+   "keyword": "artesano café",
+   "volume": 1300,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "informational",
+   "position": 32,
+   "url": "https://terruacafe.com/",
+   "etv": 1.081
+  },
+  {
+   "keyword": "cafés",
+   "volume": 1300,
+   "cpc": 0.15,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "informational",
+   "position": 19,
+   "url": "https://terruacafe.com/",
+   "etv": 4.79
+  },
+  {
+   "keyword": "cafe de especialidad",
+   "volume": 1000,
+   "cpc": 0.13,
+   "competition": "HIGH",
+   "kd": null,
+   "intent": "transactional",
+   "position": 27,
+   "url": "https://terruacafe.com/",
+   "etv": 2.039
+  },
+  {
+   "keyword": "lugar infinito café",
+   "volume": 1000,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 35,
+   "url": "https://terruacafe.com/",
+   "etv": 1.763
+  },
+  {
+   "keyword": "terrua cafe",
+   "volume": 1000,
+   "cpc": 0.17,
+   "competition": "LOW",
+   "kd": 5,
+   "intent": "navigational",
+   "position": 2,
+   "url": "https://terruacafe.com/",
+   "etv": 120.993
+  },
+  {
+   "keyword": "cafeterias lima",
+   "volume": 880,
+   "cpc": 0.08,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "commercial",
+   "position": 17,
+   "url": "https://terruacafe.com/",
+   "etv": 3.112
+  },
+  {
+   "keyword": "specialty coffee near me",
+   "volume": 880,
+   "cpc": 0.09,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "transactional",
+   "position": 49,
+   "url": "https://terruacafe.com/",
+   "etv": 0.803
+  },
+  {
+   "keyword": "amarás café",
+   "volume": 720,
+   "cpc": 0.02,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "transactional",
+   "position": 27,
+   "url": "https://terruacafe.com/",
+   "etv": 1.754
+  },
+  {
+   "keyword": "cafeteria de especialidad cerca de mi",
+   "volume": 720,
+   "cpc": 0.06,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "commercial",
+   "position": 4,
+   "url": "https://terruacafe.com/",
+   "etv": 11.76
+  },
+  {
+   "keyword": "cafeteria gourmet",
+   "volume": 720,
+   "cpc": 0.05,
+   "competition": "HIGH",
+   "kd": null,
+   "intent": "navigational",
+   "position": 14,
+   "url": "https://terruacafe.com/",
+   "etv": 0.039
+  },
+  {
+   "keyword": "cafeterias gourmet",
+   "volume": 720,
+   "cpc": 0.05,
+   "competition": "HIGH",
+   "kd": null,
+   "intent": "commercial",
+   "position": 25,
+   "url": "https://terruacafe.com/",
+   "etv": 0.014
+  },
+  {
+   "keyword": "cafetería de especialidad cerca de mi",
+   "volume": 720,
+   "cpc": 0.06,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "commercial",
+   "position": 4,
+   "url": "https://terruacafe.com/",
+   "etv": 14.969
+  },
+  {
+   "keyword": "cafetería en lima",
+   "volume": 720,
+   "cpc": 0.2,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 17,
+   "url": "https://terruacafe.com/",
+   "etv": 0.043
+  },
+  {
+   "keyword": "café de especialidad cerca de mi",
+   "volume": 720,
+   "cpc": 0.06,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "commercial",
+   "position": 3,
+   "url": "https://terruacafe.com/",
+   "etv": 21.169
+  },
+  {
+   "keyword": "cerato café",
+   "volume": 720,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "transactional",
+   "position": 17,
+   "url": "https://terruacafe.com/cafeteria-miraflores/",
+   "etv": 5.404
+  },
+  {
+   "keyword": "shampoo natural",
+   "volume": 720,
+   "cpc": 0.14,
+   "competition": "HIGH",
+   "kd": null,
+   "intent": "transactional",
+   "position": 3,
+   "url": "https://terruacafe.com/producto/shampoo-natural-de-cafe-y-sabila/",
+   "etv": 16.899
+  },
+  {
+   "keyword": "cafe de especialidad cerca de mi",
+   "volume": 590,
+   "cpc": 0.08,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "commercial",
+   "position": 6,
+   "url": "https://terruacafe.com/",
+   "etv": 6.384
+  },
+  {
+   "keyword": "cafeteria de especialidad",
+   "volume": 590,
+   "cpc": 0.14,
+   "competition": "MEDIUM",
+   "kd": null,
+   "intent": "informational",
+   "position": 3,
+   "url": "https://terruacafe.com/",
+   "etv": 5.341
+  },
+  {
+   "keyword": "café de especialidad",
+   "volume": 590,
+   "cpc": 0.14,
+   "competition": "MEDIUM",
+   "kd": null,
+   "intent": "transactional",
+   "position": 23,
+   "url": "https://terruacafe.com/",
+   "etv": 0.668
+  },
+  {
+   "keyword": "jabon exfoliante",
+   "volume": 590,
+   "cpc": 0.03,
+   "competition": "HIGH",
+   "kd": null,
+   "intent": "transactional",
+   "position": 4,
+   "url": "https://terruacafe.com/producto/jabon-exfoliante-de-cafe/",
+   "etv": 13.302
+  },
+  {
+   "keyword": "sofa cafe miraflores",
+   "volume": 590,
+   "cpc": 0.12,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 47,
+   "url": "https://terruacafe.com/",
+   "etv": 0.413
+  },
+  {
+   "keyword": "tablero ajedrez",
+   "volume": 590,
+   "cpc": 0.03,
+   "competition": "HIGH",
+   "kd": null,
+   "intent": "transactional",
+   "position": 30,
+   "url": "https://terruacafe.com/producto/tablero-de-ajedrez/",
+   "etv": 0.482
+  },
+  {
+   "keyword": "cafe callao",
+   "volume": 480,
+   "cpc": 0.03,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 18,
+   "url": "https://terruacafe.com/",
+   "etv": 0.043
+  },
+  {
+   "keyword": "frescura frutas y café",
+   "volume": 480,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "informational",
+   "position": 20,
+   "url": "https://terruacafe.com/",
+   "etv": 1.496
+  },
+  {
+   "keyword": "matcha cerca de mi",
+   "volume": 480,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "transactional",
+   "position": 39,
+   "url": "https://terruacafe.com/",
+   "etv": 0.519
+  },
+  {
+   "keyword": "shampoo de sabila",
+   "volume": 480,
+   "cpc": 0.02,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "transactional",
+   "position": 1,
+   "url": "https://terruacafe.com/producto/shampoo-natural-de-cafe-y-sabila/",
+   "etv": 29.409
+  },
+  {
+   "keyword": "teracafé",
+   "volume": 480,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "informational",
+   "position": 16,
+   "url": "https://terruacafe.com/",
+   "etv": 2.684
+  },
+  {
+   "keyword": "tienda de cafe",
+   "volume": 480,
+   "cpc": 0.26,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 32,
+   "url": "https://terruacafe.com/",
+   "etv": 0.868
+  },
+  {
+   "keyword": "cafe café",
+   "volume": 390,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": 27,
+   "intent": "navigational",
+   "position": 19,
+   "url": "https://terruacafe.com/",
+   "etv": 1.017
+  },
+  {
+   "keyword": "café café",
+   "volume": 390,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": 9,
+   "intent": "navigational",
+   "position": 26,
+   "url": "https://terruacafe.com/",
+   "etv": 0.872
+  },
+  {
+   "keyword": "café especialidad",
+   "volume": 390,
+   "cpc": 0.15,
+   "competition": "MEDIUM",
+   "kd": null,
+   "intent": "informational",
+   "position": 32,
+   "url": "https://terruacafe.com/",
+   "etv": 0.531
+  },
+  {
+   "keyword": "rutina cafe miraflores",
+   "volume": 390,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 42,
+   "url": "https://terruacafe.com/",
+   "etv": 0.254
+  },
+  {
+   "keyword": "cafeterias de especialidad",
+   "volume": 320,
+   "cpc": 0.06,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "informational",
+   "position": 3,
+   "url": "https://terruacafe.com/",
+   "etv": 23.122
+  },
+  {
+   "keyword": "cafetería de especialidad",
+   "volume": 320,
+   "cpc": 0.06,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "commercial",
+   "position": 3,
+   "url": "https://terruacafe.com/",
+   "etv": 10.8
+  },
+  {
+   "keyword": "cafetería suárez",
+   "volume": 320,
+   "cpc": 0.36,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 19,
+   "url": "https://terruacafe.com/cafeteria-miraflores/",
+   "etv": 1.35
+  },
+  {
+   "keyword": "cafeterías de especialidad",
+   "volume": 320,
+   "cpc": 0.06,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "informational",
+   "position": 8,
+   "url": "https://terruacafe.com/",
+   "etv": 0.619
+  },
+  {
+   "keyword": "café lima miraflores",
+   "volume": 320,
+   "cpc": 0.25,
+   "competition": "MEDIUM",
+   "kd": null,
+   "intent": "navigational",
+   "position": 9,
+   "url": "https://terruacafe.com/",
+   "etv": 1.195
+  },
+  {
+   "keyword": "carta de cafe",
+   "volume": 320,
+   "cpc": 0.04,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "informational",
+   "position": 39,
+   "url": "https://terruacafe.com/cafeteria-miraflores/",
+   "etv": 0.245
+  },
+  {
+   "keyword": "carta de café",
+   "volume": 320,
+   "cpc": 0.04,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "informational",
+   "position": 42,
+   "url": "https://terruacafe.com/cafeteria-miraflores/",
+   "etv": 0.008
+  },
+  {
+   "keyword": "carta de cafés",
+   "volume": 320,
+   "cpc": 0.04,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "informational",
+   "position": 38,
+   "url": "https://terruacafe.com/cafeteria-miraflores/",
+   "etv": 0.347
+  },
+  {
+   "keyword": "ribera café",
+   "volume": 320,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 16,
+   "url": "https://terruacafe.com/",
+   "etv": 1.55
+  },
+  {
+   "keyword": "cafe artesanal",
+   "volume": 260,
+   "cpc": 0.12,
+   "competition": "MEDIUM",
+   "kd": null,
+   "intent": "transactional",
+   "position": 21,
+   "url": "https://terruacafe.com/",
+   "etv": 0.369
+  },
+  {
+   "keyword": "cafe especialidad cerca de mi",
+   "volume": 260,
+   "cpc": 0.06,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "commercial",
+   "position": 5,
+   "url": "https://terruacafe.com/",
+   "etv": 3.933
+  },
+  {
+   "keyword": "cafe espresso near me",
+   "volume": 260,
+   "cpc": 0.12,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "transactional",
+   "position": 13,
+   "url": "https://terruacafe.com/",
+   "etv": 1.263
+  },
+  {
+   "keyword": "cafeterías bonitas en miraflores",
+   "volume": 260,
+   "cpc": 0.1,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "commercial",
+   "position": 7,
+   "url": "https://terruacafe.com/",
+   "etv": 3.133
+  },
+  {
+   "keyword": "café especialidad cerca de mi",
+   "volume": 260,
+   "cpc": 0.07,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "commercial",
+   "position": 10,
+   "url": "https://terruacafe.com/",
+   "etv": 1.145
+  },
+  {
+   "keyword": "té cerca de mi",
+   "volume": 260,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "transactional",
+   "position": 46,
+   "url": "https://terruacafe.com/",
+   "etv": 0.073
+  },
+  {
+   "keyword": "cafe 33",
+   "volume": 210,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 20,
+   "url": "https://terruacafe.com/",
+   "etv": 0.731
+  },
+  {
+   "keyword": "cafe quechua",
+   "volume": 210,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 27,
+   "url": "https://terruacafe.com/",
+   "etv": 0.006
+  },
+  {
+   "keyword": "cafeterías en miraflores con terraza",
+   "volume": 210,
+   "cpc": 0.08,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "commercial",
+   "position": 13,
+   "url": "https://terruacafe.com/",
+   "etv": 0.826
+  },
+  {
+   "keyword": "café 33",
+   "volume": 210,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 17,
+   "url": "https://terruacafe.com/",
+   "etv": 0.879
+  },
+  {
+   "keyword": "café 78",
+   "volume": 210,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 24,
+   "url": "https://terruacafe.com/",
+   "etv": 0.337
+  },
+  {
+   "keyword": "etcetera cafe",
+   "volume": 210,
+   "cpc": null,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 32,
+   "url": "https://terruacafe.com/",
+   "etv": 0.378
+  },
+  {
+   "keyword": "coffee cold brew",
+   "volume": 170,
+   "cpc": 0.02,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "transactional",
+   "position": 30,
+   "url": "https://terruacafe.com/producto/cold-brew/",
+   "etv": 0.14
+  },
+  {
+   "keyword": "cold brew coffee",
+   "volume": 170,
+   "cpc": 0.02,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "transactional",
+   "position": 36,
+   "url": "https://terruacafe.com/producto/cold-brew/",
+   "etv": 0.095
+  },
+  {
+   "keyword": "jabones exfoliantes naturales",
+   "volume": 170,
+   "cpc": 0.09,
+   "competition": "HIGH",
+   "kd": null,
+   "intent": "commercial",
+   "position": 3,
+   "url": "https://terruacafe.com/producto/jabon-exfoliante-de-cafe/",
+   "etv": 2.71
+  },
+  {
+   "keyword": "jabón exfoliante natural",
+   "volume": 170,
+   "cpc": 0.05,
+   "competition": "HIGH",
+   "kd": null,
+   "intent": "transactional",
+   "position": 2,
+   "url": "https://terruacafe.com/producto/jabon-exfoliante-de-cafe/",
+   "etv": 0.129
+  },
+  {
+   "keyword": "sabila shampoo",
+   "volume": 170,
+   "cpc": 0.03,
+   "competition": "MEDIUM",
+   "kd": null,
+   "intent": "transactional",
+   "position": 1,
+   "url": "https://terruacafe.com/producto/shampoo-natural-de-cafe-y-sabila/",
+   "etv": 12.105
+  },
+  {
+   "keyword": "shampoo organico",
+   "volume": 170,
+   "cpc": 0.08,
+   "competition": "HIGH",
+   "kd": null,
+   "intent": "transactional",
+   "position": 3,
+   "url": "https://terruacafe.com/producto/shampoo-natural-de-cafe-y-sabila/",
+   "etv": 4.849
+  },
+  {
+   "keyword": "tiendas de cafe",
+   "volume": 170,
+   "cpc": 0.19,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "commercial",
+   "position": 24,
+   "url": "https://terruacafe.com/",
+   "etv": 0.67
+  },
+  {
+   "keyword": "miraflores cafe",
+   "volume": 140,
+   "cpc": 0.07,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 7,
+   "url": "https://terruacafe.com/",
+   "etv": 1.037
+  },
+  {
+   "keyword": "miraflores cafeterias",
+   "volume": 140,
+   "cpc": 0.08,
+   "competition": "LOW",
+   "kd": null,
+   "intent": "navigational",
+   "position": 6,
+   "url": "https://terruacafe.com/",
+   "etv": 1.573
+  },
+  {
+   "keyword": "venta de cafe",
+   "volume": 140,
+   "cpc": 0.18,
+   "competition": "MEDIUM",
+   "kd": null,
+   "intent": "transactional",
+   "position": 35,
+   "url": "https://terruacafe.com/",
+   "etv": 0.051
+  },
+  {
+   "keyword": "venta de café",
+   "volume": 140,
+   "cpc": 0.18,
+   "competition": "MEDIUM",
+   "kd": null,
+   "intent": "transactional",
+   "position": 32,
+   "url": "https://terruacafe.com/",
+   "etv": 0.061
+  },
+  {
+   "keyword": "venta de cafés",
+   "volume": 140,
+   "cpc": 0.18,
+   "competition": "MEDIUM",
+   "kd": null,
+   "intent": "transactional",
+   "position": 17,
+   "url": "https://terruacafe.com/",
+   "etv": 0.298
+  }
+ ],
+ "competitors": [
+  {
+   "domain": "tripadvisor.com.pe",
+   "kind": "directorio",
+   "shared_keywords": 37,
+   "avg_position": 9.7,
+   "my_etv": 629.4,
+   "their_etv": 1752.2,
+   "domain_etv": 1455239
+  },
+  {
+   "domain": "rappi.com.pe",
+   "kind": "marketplace",
+   "shared_keywords": 28,
+   "avg_position": 21.3,
+   "my_etv": 416.2,
+   "their_etv": 906.4,
+   "domain_etv": 468159
+  },
+  {
+   "domain": "elcomercio.pe",
+   "kind": "medio",
+   "shared_keywords": 21,
+   "avg_position": 11.4,
+   "my_etv": 469.1,
+   "their_etv": 628.3,
+   "domain_etv": 1687943
+  },
+  {
+   "domain": "plazavea.com.pe",
+   "kind": "retail",
+   "shared_keywords": 21,
+   "avg_position": 31.3,
+   "my_etv": 235.3,
+   "their_etv": 92.3,
+   "domain_etv": 1140395
+  },
+  {
+   "domain": "artecafeperu.com",
+   "kind": "directo",
+   "shared_keywords": 19,
+   "avg_position": 19.8,
+   "my_etv": 240.3,
+   "their_etv": 176.4,
+   "domain_etv": 943
+  },
+  {
+   "domain": "falabella.com.pe",
+   "kind": "retail",
+   "shared_keywords": 18,
+   "avg_position": 34.7,
+   "my_etv": 125.3,
+   "their_etv": 63.2,
+   "domain_etv": 3127358
+  },
+  {
+   "domain": "cafedelima.pe",
+   "kind": "directo",
+   "shared_keywords": 16,
+   "avg_position": 16.4,
+   "my_etv": 445.5,
+   "their_etv": 292.2,
+   "domain_etv": 6116
+  },
+  {
+   "domain": "restaurantguru.com",
+   "kind": "directorio",
+   "shared_keywords": 15,
+   "avg_position": 31.7,
+   "my_etv": 170.0,
+   "their_etv": 74.1,
+   "domain_etv": 46378
+  },
+  {
+   "domain": "cafelab.pe",
+   "kind": "directo",
+   "shared_keywords": 15,
+   "avg_position": 19.7,
+   "my_etv": 390.7,
+   "their_etv": 227.6,
+   "domain_etv": 2583
+  }
+ ],
+ "gap": [
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "coffee cerca de mi",
+   "volume": 40500,
+   "competitor_position": 28,
+   "intent": "commercial",
+   "actionable": true
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafetería",
+   "volume": 40500,
+   "competitor_position": 12,
+   "intent": "informational",
+   "actionable": true
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafes cerca de mi",
+   "volume": 22200,
+   "competitor_position": 4,
+   "intent": "commercial",
+   "actionable": true
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "milenaria café",
+   "volume": 5400,
+   "competitor_position": 38,
+   "intent": "transactional",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "la tiendecita blanca",
+   "volume": 5400,
+   "competitor_position": 39,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "mó.café angamos",
+   "volume": 5400,
+   "competitor_position": 30,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafe kamila",
+   "volume": 5400,
+   "competitor_position": 37,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafe de lima",
+   "volume": 5400,
+   "competitor_position": 1,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafeteria de lima",
+   "volume": 5400,
+   "competitor_position": 1,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafe de lima angamos",
+   "volume": 5400,
+   "competitor_position": 1,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "primavera 120",
+   "volume": 3600,
+   "competitor_position": 49,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "paralelo restaurante café",
+   "volume": 3600,
+   "competitor_position": 29,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "mó.café balboa",
+   "volume": 3600,
+   "competitor_position": 27,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafe a bistro lima",
+   "volume": 2900,
+   "competitor_position": 11,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafe a bistro",
+   "volume": 2900,
+   "competitor_position": 42,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "manhattan restaurante café bar",
+   "volume": 2900,
+   "competitor_position": 38,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafe de la paz",
+   "volume": 2900,
+   "competitor_position": 40,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "ché chá miraflores",
+   "volume": 2400,
+   "competitor_position": 38,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafeterias near me",
+   "volume": 1900,
+   "competitor_position": 26,
+   "intent": "commercial",
+   "actionable": true
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafeteria sur",
+   "volume": 1600,
+   "competitor_position": 17,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "coffee time miraflores",
+   "volume": 1600,
+   "competitor_position": 23,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "william flores café",
+   "volume": 1600,
+   "competitor_position": 41,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "café colombia restobar",
+   "volume": 1600,
+   "competitor_position": 35,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cabina lima",
+   "volume": 1600,
+   "competitor_position": 19,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "camerino caffe",
+   "volume": 1300,
+   "competitor_position": 36,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "lima 141",
+   "volume": 1300,
+   "competitor_position": 35,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cofijaus lima",
+   "volume": 1300,
+   "competitor_position": 19,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "estacion 329",
+   "volume": 1300,
+   "competitor_position": 41,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "decatta café",
+   "volume": 1300,
+   "competitor_position": 29,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafe san isidro",
+   "volume": 1000,
+   "competitor_position": 24,
+   "intent": "navigational",
+   "actionable": true
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "montcafé centro de lima",
+   "volume": 1000,
+   "competitor_position": 28,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "eden bar lima calle bellavista miraflores",
+   "volume": 1000,
+   "competitor_position": 39,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafeteria san isidro",
+   "volume": 1000,
+   "competitor_position": 27,
+   "intent": "navigational",
+   "actionable": true
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "desayunos miraflores",
+   "volume": 880,
+   "competitor_position": 60,
+   "intent": "navigational",
+   "actionable": true
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "pasteleria miraflores",
+   "volume": 720,
+   "competitor_position": 56,
+   "intent": "navigational",
+   "actionable": true
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafe 2222",
+   "volume": 720,
+   "competitor_position": 5,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafe caneli izaguirre",
+   "volume": 720,
+   "competitor_position": 21,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "core lima café",
+   "volume": 720,
+   "competitor_position": 15,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "lima 1821",
+   "volume": 590,
+   "competitor_position": 42,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafeteria 51",
+   "volume": 590,
+   "competitor_position": 16,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "chifa angamos",
+   "volume": 590,
+   "competitor_position": 44,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "menu miraflores",
+   "volume": 590,
+   "competitor_position": 29,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafe 51",
+   "volume": 590,
+   "competitor_position": 24,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "lima con cafeina",
+   "volume": 480,
+   "competitor_position": 26,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "café cercano",
+   "volume": 480,
+   "competitor_position": 15,
+   "intent": "navigational",
+   "actionable": true
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafeteria pueblo libre",
+   "volume": 480,
+   "competitor_position": 60,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafés cercanos",
+   "volume": 480,
+   "competitor_position": 12,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "café más cercano",
+   "volume": 480,
+   "competitor_position": 6,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafeterías en el centro de lima",
+   "volume": 480,
+   "competitor_position": 11,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "café cerca",
+   "volume": 480,
+   "competitor_position": 8,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "calle 2 de mayo 524 miraflores",
+   "volume": 480,
+   "competitor_position": 42,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "calle cantuarias 270 miraflores",
+   "volume": 480,
+   "competitor_position": 30,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "arepa cafe lima",
+   "volume": 480,
+   "competitor_position": 15,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafe de barrio",
+   "volume": 480,
+   "competitor_position": 34,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "calle san martín 459 miraflores",
+   "volume": 480,
+   "competitor_position": 26,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafés cerca",
+   "volume": 480,
+   "competitor_position": 10,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "zimmermann miraflores",
+   "volume": 480,
+   "competitor_position": 43,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "expreso 27",
+   "volume": 480,
+   "competitor_position": 34,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "cafeterias en centro de lima",
+   "volume": 480,
+   "competitor_position": 16,
+   "intent": "commercial",
+   "actionable": false
+  },
+  {
+   "competitor": "cafedelima.pe",
+   "keyword": "café de lima express",
+   "volume": 390,
+   "competitor_position": 1,
+   "intent": "transactional",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "coffee",
+   "volume": 40500,
+   "competitor_position": 24,
+   "intent": "informational",
+   "actionable": true
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "cafetería",
+   "volume": 40500,
+   "competitor_position": 16,
+   "intent": "informational",
+   "actionable": true
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "cafés cerca de mi",
+   "volume": 22200,
+   "competitor_position": 32,
+   "intent": "commercial",
+   "actionable": true
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "three monkeys coffee cusco",
+   "volume": 18100,
+   "competitor_position": 11,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "pickadeli",
+   "volume": 12100,
+   "competitor_position": 8,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "rutina cafe",
+   "volume": 12100,
+   "competitor_position": 19,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "alanya repostería",
+   "volume": 12100,
+   "competitor_position": 4,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "florencia y fortunata specialty coffee",
+   "volume": 9900,
+   "competitor_position": 21,
+   "intent": "commercial",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "barra botanica",
+   "volume": 8100,
+   "competitor_position": 12,
+   "intent": "transactional",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "origen tostadores de café",
+   "volume": 6600,
+   "competitor_position": 15,
+   "intent": "transactional",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "amarena bolognesi",
+   "volume": 6600,
+   "competitor_position": 18,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "mozart restaurante café",
+   "volume": 6600,
+   "competitor_position": 22,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "casona ofelia",
+   "volume": 5400,
+   "competitor_position": 58,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "milenaria café",
+   "volume": 5400,
+   "competitor_position": 8,
+   "intent": "transactional",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "gianfranco caffe",
+   "volume": 5400,
+   "competitor_position": 19,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "kafi wasi café tostaduría",
+   "volume": 5400,
+   "competitor_position": 16,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "l'atelier café concept",
+   "volume": 4400,
+   "competitor_position": 7,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "cercanía pan y café",
+   "volume": 4400,
+   "competitor_position": 33,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "parque 3 de octubre",
+   "volume": 4400,
+   "competitor_position": 32,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "sra zapata flores & café",
+   "volume": 4400,
+   "competitor_position": 53,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "neira café lab",
+   "volume": 4400,
+   "competitor_position": 5,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "amarena la mar",
+   "volume": 4400,
+   "competitor_position": 6,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "rutina café san isidro",
+   "volume": 4400,
+   "competitor_position": 30,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "glotons",
+   "volume": 3600,
+   "competitor_position": 11,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "cafeina",
+   "volume": 3600,
+   "competitor_position": 42,
+   "intent": "informational",
+   "actionable": true
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "rutina café begonias",
+   "volume": 3600,
+   "competitor_position": 36,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "fosh de chocolate",
+   "volume": 3600,
+   "competitor_position": 20,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "espresso",
+   "volume": 2900,
+   "competitor_position": 19,
+   "intent": "informational",
+   "actionable": true
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "4d angamos",
+   "volume": 2900,
+   "competitor_position": 35,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "fudge de chocolate",
+   "volume": 2900,
+   "competitor_position": 12,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "punto café",
+   "volume": 2900,
+   "competitor_position": 12,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "fosh",
+   "volume": 2400,
+   "competitor_position": 43,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "cafe pasado",
+   "volume": 2400,
+   "competitor_position": 40,
+   "intent": "navigational",
+   "actionable": true
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "alanya",
+   "volume": 2400,
+   "competitor_position": 15,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "amauta coffee",
+   "volume": 2400,
+   "competitor_position": 11,
+   "intent": "transactional",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "the coffee road",
+   "volume": 2400,
+   "competitor_position": 7,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "feria del libro ricardo palma",
+   "volume": 1900,
+   "competitor_position": 36,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "lynch café para volar",
+   "volume": 1900,
+   "competitor_position": 9,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "cafe california",
+   "volume": 1900,
+   "competitor_position": 33,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "kaldis specialty coffee grimaldo",
+   "volume": 1900,
+   "competitor_position": 22,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "cafe espresso",
+   "volume": 1900,
+   "competitor_position": 30,
+   "intent": "transactional",
+   "actionable": true
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "chifa luna nueva",
+   "volume": 1900,
+   "competitor_position": 43,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "cafeterias near me",
+   "volume": 1900,
+   "competitor_position": 39,
+   "intent": "commercial",
+   "actionable": true
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "tasta café",
+   "volume": 1900,
+   "competitor_position": 5,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "d'sala caffè",
+   "volume": 1900,
+   "competitor_position": 5,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "colonia & co",
+   "volume": 1600,
+   "competitor_position": 41,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "piola café",
+   "volume": 1600,
+   "competitor_position": 30,
+   "intent": "transactional",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "cafe sur",
+   "volume": 1600,
+   "competitor_position": 4,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "tony's café",
+   "volume": 1600,
+   "competitor_position": 14,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "neira café lab chacarilla",
+   "volume": 1600,
+   "competitor_position": 7,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "cafeteria sur",
+   "volume": 1600,
+   "competitor_position": 3,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "museo del café peruano",
+   "volume": 1600,
+   "competitor_position": 12,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "book vivant",
+   "volume": 1600,
+   "competitor_position": 21,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "la colibrí café",
+   "volume": 1600,
+   "competitor_position": 6,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "mishasho",
+   "volume": 1600,
+   "competitor_position": 11,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "república café",
+   "volume": 1600,
+   "competitor_position": 39,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "cabina lima",
+   "volume": 1600,
+   "competitor_position": 26,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "kafi wasi",
+   "volume": 1600,
+   "competitor_position": 13,
+   "intent": "informational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "cafe san antonio",
+   "volume": 1300,
+   "competitor_position": 15,
+   "intent": "navigational",
+   "actionable": false
+  },
+  {
+   "competitor": "cafelab.pe",
+   "keyword": "comadre café",
+   "volume": 1300,
+   "competitor_position": 10,
+   "intent": "navigational",
+   "actionable": false
+  }
+ ],
+ "keyword_ideas": [
+  {
+   "keyword": "cafetería miraflores",
+   "volume": 4400,
+   "cpc": 0.08,
+   "competition": "LOW",
+   "intent": "navigational",
+   "page_type": "Local",
+   "action": "Ya está en top 5: reforzar ficha de Google y reseñas"
+  },
+  {
+   "keyword": "café en grano",
+   "volume": 1000,
+   "cpc": 0.15,
+   "competition": "HIGH",
+   "intent": "transactional",
+   "page_type": "Producto",
+   "action": "Crear categoría 'Café en grano' con fichas por proceso"
+  },
+  {
+   "keyword": "terrua cafetería cafeteria en miraflores",
+   "volume": 1000,
+   "cpc": 0.16,
+   "competition": "LOW",
+   "intent": "transactional",
+   "page_type": "Marca",
+   "action": "Proteger el SERP de marca"
+  },
+  {
+   "keyword": "café de especialidad cerca de mi",
+   "volume": 720,
+   "cpc": 0.06,
+   "competition": "LOW",
+   "intent": "commercial",
+   "page_type": "Local",
+   "action": "Ya está en pos. 3-6"
+  },
+  {
+   "keyword": "café de especialidad",
+   "volume": 590,
+   "cpc": 0.14,
+   "competition": "MEDIUM",
+   "intent": "transactional",
+   "page_type": "Informativa",
+   "action": "Pos. 23: crear página pilar 'Qué es el café de especialidad'"
+  },
+  {
+   "keyword": "café en grano tostado",
+   "volume": 210,
+   "cpc": 0.15,
+   "competition": "HIGH",
+   "intent": "transactional",
+   "page_type": "Producto",
+   "action": "Ficha de producto con datos de tostado"
+  },
+  {
+   "keyword": "cafetería pet friendly miraflores",
+   "volume": 170,
+   "cpc": null,
+   "competition": "LOW",
+   "intent": "navigational",
+   "page_type": "Local",
+   "action": "Terruá es pet friendly: crear página y contenido"
+  },
+  {
+   "keyword": "tipos de café en grano",
+   "volume": 140,
+   "cpc": null,
+   "competition": "LOW",
+   "intent": "informational",
+   "page_type": "Blog",
+   "action": "Artículo: variedades y procesos (natural, honey, lavado)"
+  },
+  {
+   "keyword": "café verde en grano",
+   "volume": 140,
+   "cpc": 0.08,
+   "competition": "MEDIUM",
+   "intent": "transactional",
+   "page_type": "Producto",
+   "action": "Evaluar venta de grano verde (KD 52)"
+  },
+  {
+   "keyword": "venta de café en grano en lima",
+   "volume": 70,
+   "cpc": 0.19,
+   "competition": "HIGH",
+   "intent": "transactional",
+   "page_type": "Producto",
+   "action": "Landing de venta en Lima con envíos (KD 50)"
+  },
+  {
+   "keyword": "café de especialidad perú",
+   "volume": 70,
+   "cpc": 0.09,
+   "competition": "HIGH",
+   "intent": "commercial",
+   "page_type": "Producto",
+   "action": "Landing de origen Villa Rica"
+  },
+  {
+   "keyword": "café de especialidad lima",
+   "volume": 40,
+   "cpc": 0.07,
+   "competition": "HIGH",
+   "intent": "commercial",
+   "page_type": "Local",
+   "action": "Incluir en títulos y H2 de la home"
+  }
+ ],
+ "seasonality": {
+  "months": [
+   "2025-09",
+   "2025-10",
+   "2025-11",
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08"
+  ],
+  "series": {
+   "café en grano": [
+    1300,
+    1000,
+    1000,
+    720,
+    720,
+    720,
+    720,
+    1000,
+    1000,
+    1300,
+    1000,
+    1000
+   ],
+   "cafetería miraflores": [
+    5400,
+    4400,
+    4400,
+    4400,
+    4400,
+    3600,
+    4400,
+    3600,
+    4400,
+    3600,
+    3600,
+    4400
+   ],
+   "café de especialidad": [
+    590,
+    720,
+    590,
+    480,
+    480,
+    390,
+    590,
+    590,
+    590,
+    720,
+    720,
+    720
+   ]
+  }
+ },
+ "lighthouse": {
+  "device": "desktop",
+  "url": "https://terruacafe.com/",
+  "performance": 78,
+  "accessibility": 83,
+  "best_practices": 73,
+  "seo": 100,
+  "lcp_ms": 2824.6,
+  "fcp_ms": 1402.1,
+  "cls": 0.005,
+  "tbt_ms": 74.5,
+  "ttfb_ms": 186,
+  "tti_ms": 5199.5,
+  "redirects_ms": 1734.0,
+  "total_bytes": 7027281,
+  "speed_index_ms": 1795.5
+ },
+ "onpage": {
+  "url": "https://terruacafe.com/",
+  "score": 98.2,
+  "title": "Cafetería de Especialidad en Miraflores - Terrua Cafe",
+  "title_length": 53,
+  "description_length": 133,
+  "canonical": true,
+  "https": true,
+  "h1_count": 2,
+  "h1": [
+   "Café de especialidad en grano desde Villa Rica",
+   "Cafetería de especialidad en Miraflores"
+  ],
+  "word_count": 941,
+  "images": 7,
+  "scripts": 47,
+  "render_blocking": 1,
+  "internal_links": 36,
+  "external_links": 13,
+  "html_errors": 3,
+  "duplicate_meta": [
+   "generator"
+  ],
+  "low_content_rate": true,
+  "images_without_title": true,
+  "og_complete": true,
+  "indexed_param_urls": [
+   "?srsltid"
+  ]
+ },
+ "technologies": [
+  {
+   "category": "CMS",
+   "name": "WordPress"
+  },
+  {
+   "category": "Constructor de páginas",
+   "name": "Elementor 4.3.3"
+  },
+  {
+   "category": "Servidor",
+   "name": "LiteSpeed"
+  },
+  {
+   "category": "Caché",
+   "name": "LiteSpeed Cache"
+  },
+  {
+   "category": "CDN",
+   "name": "Cloudflare"
+  },
+  {
+   "category": "CDN",
+   "name": "Unpkg"
+  },
+  {
+   "category": "Protocolo",
+   "name": "HTTP/3"
+  },
+  {
+   "category": "Base de datos",
+   "name": "MySQL"
+  },
+  {
+   "category": "Lenguaje",
+   "name": "PHP"
+  },
+  {
+   "category": "Marketing",
+   "name": "HubSpot"
+  },
+  {
+   "category": "Seguridad",
+   "name": "reCAPTCHA"
+  },
+  {
+   "category": "Analítica y otros",
+   "name": "Google Tag Manager"
+  },
+  {
+   "category": "Analítica y otros",
+   "name": "Facebook"
+  },
+  {
+   "category": "Analítica y otros",
+   "name": "Metricool"
+  },
+  {
+   "category": "Analítica y otros",
+   "name": "Trustindex"
+  },
+  {
+   "category": "Analítica y otros",
+   "name": "GTranslate"
+  },
+  {
+   "category": "Pagos",
+   "name": "Stripe"
+  }
+ ],
+ "backlinks": {
+  "summary": {
+   "rank": 88,
+   "backlinks": 262,
+   "referring_domains": 246,
+   "nofollow_domains": 14,
+   "broken_backlinks": 2,
+   "broken_pages": 15,
+   "spam_score": 48,
+   "target_spam_score": 1
+  },
+  "anchors": [
+   {
+    "anchor": "Expert terruacafe.com Link Building for Higher Rankings and Better SEO Authority",
+    "backlinks": 177,
+    "domains": 175,
+    "spam_score": 53,
+    "kind": "spam"
+   },
+   {
+    "anchor": "terruacafe.com",
+    "backlinks": 33,
+    "domains": 31,
+    "spam_score": 50,
+    "kind": "marca"
+   },
+   {
+    "anchor": "High Quality Dofollow Backlinks DA 50 PA 40 Premium PBN Network Service terruacafe.com…",
+    "backlinks": 22,
+    "domains": 22,
+    "spam_score": 62,
+    "kind": "spam"
+   },
+   {
+    "anchor": "https://terruacafe.com/",
+    "backlinks": 8,
+    "domains": 2,
+    "spam_score": 1,
+    "kind": "url"
+   },
+   {
+    "anchor": "terruacafe.com Visit Terrua Cafeteria",
+    "backlinks": 4,
+    "domains": 1,
+    "spam_score": null,
+    "kind": "marca"
+   },
+   {
+    "anchor": "Terruá Café / Terrua Café / Terrua Cafe",
+    "backlinks": 5,
+    "domains": 4,
+    "spam_score": 12,
+    "kind": "marca"
+   },
+   {
+    "anchor": "Sitio web / Website / Link",
+    "backlinks": 6,
+    "domains": 4,
+    "spam_score": null,
+    "kind": "genérico"
+   }
+  ],
+  "timeseries": [
+   {
+    "month": "2025-10",
+    "new": 0,
+    "lost": 2
+   },
+   {
+    "month": "2025-11",
+    "new": 11,
+    "lost": 0
+   },
+   {
+    "month": "2025-12",
+    "new": 1,
+    "lost": 2
+   },
+   {
+    "month": "2026-01",
+    "new": 9,
+    "lost": 4
+   },
+   {
+    "month": "2026-02",
+    "new": 5,
+    "lost": 2
+   },
+   {
+    "month": "2026-03",
+    "new": 2,
+    "lost": 2
+   },
+   {
+    "month": "2026-04",
+    "new": 4,
+    "lost": 3
+   },
+   {
+    "month": "2026-05",
+    "new": 7,
+    "lost": 4
+   },
+   {
+    "month": "2026-06",
+    "new": 2,
+    "lost": 8
+   },
+   {
+    "month": "2026-07",
+    "new": 4,
+    "lost": 3
+   },
+   {
+    "month": "2026-08",
+    "new": 18,
+    "lost": 4
+   },
+   {
+    "month": "2026-09",
+    "new": 156,
+    "lost": 2
+   }
+  ],
+  "ref_domains": [
+   {
+    "domain": "hypelist.com",
+    "rank": 22,
+    "backlinks": 3,
+    "spam_score": 3
+   }
+  ],
+  "link_gap_note": "La intersección de cafedelima.pe, cafelab.pe y artecafeperu.com solo devolvió 18 dominios spam.",
+  "link_targets": [
+   "peru21.pe",
+   "actual.pe",
+   "frontera.pe",
+   "guiadelima.pe",
+   "ctxplorer.com",
+   "miraflores.gob.pe",
+   "tripadvisor.com.pe",
+   "cafelab.pe"
+  ]
+ },
+ "local": {
+  "query": "cafetería de especialidad miraflores",
+  "pack": [
+   {
+    "name": "Milenaria Cafe",
+    "rating": 4.5,
+    "reviews": 998,
+    "address": "Calle Alcanfores 350 B",
+    "is_me": false
+   },
+   {
+    "name": "Neira Café Lab - Miraflores",
+    "rating": 4.7,
+    "reviews": 931,
+    "address": "Ca. Enrique Palacios 1074",
+    "is_me": false
+   },
+   {
+    "name": "ORIGEN | Tostadores de Café",
+    "rating": 4.9,
+    "reviews": 37,
+    "address": "Ca. Libertad 430",
+    "is_me": false
+   }
+  ],
+  "me_in_pack": false,
+  "platforms": [
+   {
+    "name": "TripAdvisor",
+    "status": "N.º 1 en 'Café en Miraflores' con 5,0 de 5"
+   },
+   {
+    "name": "Instagram",
+    "status": "@terruacafe, más de 12 mil seguidores"
+   },
+   {
+    "name": "Dirección",
+    "status": "Pasaje Tello 163, Miraflores"
+   },
+   {
+    "name": "Horario",
+    "status": "Lun-sáb 8:30-20:00, dom 9:00-19:00"
+   }
+  ]
+ },
+ "ai": {
+  "google_mentions": 11,
+  "ai_search_volume": 44460,
+  "sources": [
+   {
+    "domain": "terruacafe.com",
+    "mentions": 11,
+    "ai_volume": 44460
+   },
+   {
+    "domain": "www.youtube.com",
+    "mentions": 7,
+    "ai_volume": 2740
+   },
+   {
+    "domain": "www.natura.com.pe",
+    "mentions": 4,
+    "ai_volume": 2430
+   },
+   {
+    "domain": "inkafarma.pe",
+    "mentions": 4,
+    "ai_volume": 2430
+   },
+   {
+    "domain": "www.facebook.com",
+    "mentions": 4,
+    "ai_volume": 1190
+   },
+   {
+    "domain": "www.instagram.com",
+    "mentions": 3,
+    "ai_volume": 41350
+   },
+   {
+    "domain": "kallma.com",
+    "mentions": 3,
+    "ai_volume": 1550
+   },
+   {
+    "domain": "granvelada.com",
+    "mentions": 3,
+    "ai_volume": 820
+   },
+   {
+    "domain": "www.tiktok.com",
+    "mentions": 2,
+    "ai_volume": 41090
+   },
+   {
+    "domain": "www.wong.pe",
+    "mentions": 2,
+    "ai_volume": 1070
+   }
+  ],
+  "chatgpt": {
+   "model": "gpt-4o (web)",
+   "prompt": "¿Cuáles son las mejores cafeterías de especialidad en Miraflores y dónde puedo comprar café peruano en grano de especialidad?",
+   "blocks": [
+    {
+     "topic": "Mejores cafeterías de especialidad en Miraflores",
+     "mentions_me": false,
+     "cited": "",
+     "recommended": "Raíz Coffee, Milimétrica, Mona Café, Garúa, Etcétera, Praga, Arabica, Ayni, Liberta, Puku Puku, El Pan de la Chola, Mó Café"
+    },
+    {
+     "topic": "Dónde comprar café peruano en grano",
+     "mentions_me": true,
+     "cited": "terruacafe.com/faqs/",
+     "recommended": "Punto Café, Neira Café Lab, ACCO, Café del Camino, Amaruya, Café 1821, Terruá Café, Ice Qori"
+    }
+   ],
+   "cited_domains": [
+    "ctxplorer.com",
+    "guiadelima.pe",
+    "miraflores.gob.pe",
+    "tripadvisor.co",
+    "monacafe.pe",
+    "accocafe.com",
+    "cafedelcamino.pe",
+    "amaruyacafe.com"
+   ]
+  }
+ },
+ "serp": [
+  {
+   "rank": 1,
+   "title": "Milenaria Cafe",
+   "type": "local_pack",
+   "is_me": false
+  },
+  {
+   "rank": 2,
+   "title": "Neira Café Lab - Miraflores",
+   "type": "local_pack",
+   "is_me": false
+  },
+  {
+   "rank": 3,
+   "title": "ORIGEN | Tostadores de Café",
+   "type": "local_pack",
+   "is_me": false
+  },
+  {
+   "rank": 4,
+   "title": "cafelab.pe: cafeterías de Miraflores",
+   "type": "organic",
+   "is_me": false
+  },
+  {
+   "rank": 5,
+   "title": "Instagram: Cafeterías en Miraflores",
+   "type": "organic",
+   "is_me": false
+  },
+  {
+   "rank": 6,
+   "title": "Terrua Cafe: Cafetería de Especialidad en Miraflores",
+   "type": "organic",
+   "is_me": true
+  },
+  {
+   "rank": 7,
+   "title": "TripAdvisor: Los 10 mejores en Café de Miraflores",
+   "type": "organic",
+   "is_me": false
+  },
+  {
+   "rank": 8,
+   "title": "Perú21: 21 cafeterías de especialidad peruanas",
+   "type": "organic",
+   "is_me": false
+  },
+  {
+   "rank": 9,
+   "title": "Instagram: Terrua Café (@terruacafe)",
+   "type": "organic",
+   "is_me": true
+  },
+  {
+   "rank": 10,
+   "title": "actual.pe: 7 mejores cafeterías en Miraflores",
+   "type": "organic",
+   "is_me": false
+  },
+  {
+   "rank": 11,
+   "title": "cafedelima.pe",
+   "type": "organic",
+   "is_me": false
+  },
+  {
+   "rank": 12,
+   "title": "frontera.pe: 7 mejores cafeterías en Miraflores",
+   "type": "organic",
+   "is_me": false
+  }
+ ],
+ "youtube": [
+  {
+   "rank": 1,
+   "title": "CAFÉ PERUANO de ESPECIALIDAD: la verdad detrás del café que tomas cada día",
+   "channel": "uncafeconelflaco",
+   "views": 555,
+   "age": "hace 10 meses"
+  },
+  {
+   "rank": 2,
+   "title": "GUÍA: CAFÉ de ESPECIALIDAD. Todo lo que tenés que saber para comprar",
+   "channel": "flat&white",
+   "views": null,
+   "age": "hace 6 años"
+  },
+  {
+   "rank": 3,
+   "title": "7 Cafeterías de especialidad en Lima",
+   "channel": "El Cafeteador",
+   "views": 793,
+   "age": "hace 4 meses"
+  },
+  {
+   "rank": 4,
+   "title": "Rueda de negocios del café peruano",
+   "channel": "TVPerú Noticias",
+   "views": 5766,
+   "age": "hace 11 meses"
+  },
+  {
+   "rank": 5,
+   "title": "¿Por qué el mundo está mirando el CAFÉ PERUANO?",
+   "channel": "Jesús Alzamora",
+   "views": null,
+   "age": "hace 1 año"
+  },
+  {
+   "rank": 6,
+   "title": "Café de especialidad: ¿Qué es y qué lo hace tan especial?",
+   "channel": "Cafeteína",
+   "views": 4305,
+   "age": "hace 5 años"
+  },
+  {
+   "rank": 7,
+   "title": "CAFÉ DEL PERÚ | CAFES ESPECIALES | DOCUMENTAL",
+   "channel": "Juan Carlos Ruiz",
+   "views": 3636,
+   "age": "hace 4 años"
+  }
+ ],
+ "notes": [
+  "Amazon no se ejecutó: DataForSEO no ofrece Amazon Perú.",
+  "Lighthouse solo en escritorio y solo la home; falta rastreo completo del sitio.",
+  "Business Listings devolvió cadenas grandes; se usó el SERP local."
+ ],
+ "site": {
+  "domain": "terruacafe.com",
+  "robots": {
+   "exists": true,
+   "blocks_all": false,
+   "sitemaps": [
+    "https://terruacafe.com/sitemap_index.xml"
+   ]
+  },
+  "sitemap": {
+   "found": true,
+   "total_urls": 61,
+   "breakdown": {
+    "post-sitemap.xml": 8,
+    "page-sitemap.xml": 23,
+    "product-sitemap.xml": 20,
+    "category-sitemap.xml": 4,
+    "product_cat-sitemap.xml": 6
+   },
+   "url": "https://terruacafe.com/sitemap_index.xml"
+  },
+  "home": {
+   "status": 200,
+   "final_url": "https://terruacafe.com/",
+   "html_bytes": 314689,
+   "schema_types": [
+    "ImageObject",
+    "Organization"
+   ],
+   "jsonld_blocks": 1,
+   "img_total": 64,
+   "img_without_alt": 25,
+   "lang": "es",
+   "viewport": true,
+   "robots_meta": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "generators": [
+    "WordPress 7.1.2",
+    "Elementor 4.3.3; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+   ],
+   "h1_count": 2,
+   "has_gtm": true,
+   "schema_has_sameas": true,
+   "schema_has_address": false,
+   "schema_has_logo": true
+  },
+  "redirects": {
+   "http": [
+    301,
+    "https://terruacafe.com/"
+   ],
+   "www": [
+    301,
+    "https://terruacafe.com/"
+   ]
+  }
+ },
+ "serp_features": {
+  "people_also_ask": true,
+  "ai_overview_in_paa": true,
+  "local_pack": true,
+  "query": "cafetería de especialidad miraflores"
+ }
+}

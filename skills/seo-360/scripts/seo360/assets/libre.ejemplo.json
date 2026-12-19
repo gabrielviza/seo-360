@@ -1,0 +1,17 @@
+{
+  "domain": "ejemplo.com",
+  "business_name": "Mi Negocio",
+  "location": "Peru",
+  "language": "es",
+  "brand_terms": ["mi negocio", "minegocio"],
+  "online_only": false,
+  "local_query": "cafetería de especialidad en miraflores",
+  "direct_competitors": ["competidor1.com", "competidor2.com"],
+  "gbp": {"exists": true, "name": "Mi Negocio", "category": "Cafetería", "rating": 4.6, "reviews": 18},
+  "ai_answers": [
+    {"prompt": "¿Cuáles son las mejores cafeterías de especialidad en Miraflores?", "answer": "Pega aquí la respuesta completa de ChatGPT, con sus enlaces."},
+    {"prompt": "¿Dónde puedo comprar café peruano en grano en Lima?", "answer": "Pega aquí la respuesta completa de ChatGPT."}
+  ],
+  "gsc_export": "",
+  "pagespeed": {}
+}
